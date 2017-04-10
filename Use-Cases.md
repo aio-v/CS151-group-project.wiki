@@ -1,5 +1,3 @@
-# Use Cases
-
 ### ToC
 
 1. ...
